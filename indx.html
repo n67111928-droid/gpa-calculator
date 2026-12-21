@@ -1,0 +1,56 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GPA Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>GPA Calculator</h1>
+      <p>Select your letter grades to calculate your semester GPA</p>
+    </header>
+
+    <div id="course-list" class="course-list">
+      <!-- Default courses are injected by script.js -->
+    </div>
+
+    <button id="add-course-btn" class="btn btn-secondary" type="button">
+      + Add Another Course
+    </button>
+
+    <div class="actions">
+      <button id="calculate-btn" class="btn btn-primary" type="button">
+        Calculate GPA
+      </button>
+      <button id="reset-btn" class="btn btn-outline" type="button">
+        Reset
+      </button>
+    </div>
+
+    <section id="result-card" class="result-card hidden">
+      <div class="gpa-display">
+        <span class="label">Your Semester GPA</span>
+        <span id="gpa-value" class="gpa-number">0.00</span>
+        <span id="status-badge" class="badge">--</span>
+      </div>
+      <div class="stats">
+        <div>
+          <span class="stat-label">Total Credits</span>
+          <strong id="total-credits">0</strong>
+        </div>
+        <div>
+          <span class="stat-label">Total Points</span>
+          <strong id="total-points">0.00</strong>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
